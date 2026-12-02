@@ -1,0 +1,805 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sanjay Portfolio</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Caveat:wght@600&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700;800&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div id="loader">
+        <!-- Yin Yang Loader -->
+        <div class="yin-yang-loader"></div>
+    </div>
+
+    <!-- Navigation -->
+    <header id="header">
+        <nav>
+            <div class="logo" tabindex="-1">
+                <a href="#hero" aria-label="home">
+                    <svg id="logo" xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 84 96">
+                        <title>Sanjay Logo</title>
+                        <g transform="translate(-8.000000, -2.000000)">
+                            <g transform="translate(11.000000, 5.000000)">
+                                <polygon id="Shape" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" points="39 0 0 22 0 67 39 90 78 68 78 23" fill="none"></polygon>
+                                <text x="39" y="59" fill="currentColor" font-size="36" font-family="var(--font-mono)" font-weight="bold" text-anchor="middle">S</text>
+                            </g>
+                        </g>
+                    </svg>
+                </a>
+            </div>
+            
+            <button class="hamburger" aria-label="Menu">
+                <div class="hamburger-box">
+                    <div class="hamburger-inner"></div>
+                </div>
+            </button>
+
+            <div class="nav-links">
+                <ol>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#achievements">Achievements</a></li>
+                    <li><a href="#certificates">Certificates</a></li>
+                    <li><a href="#my-works">Built for Others</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ol>
+                <a href="#contact" class="resume-button">Resume</a>
+                <!-- Theme Toggle (Yin Yang element) -->
+                <button class="theme-toggle" aria-label="Toggle Theme" title="Toggle Yin/Yang theme">
+                    <div class="yin-yang-icon"></div>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Left Orientation (Socials) -->
+    <div class="orientation-left fade-up">
+        <ul class="social-side-list">
+            <li><a href="https://github.com/sanjay-aitech" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><title>GitHub</title><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg></a></li>
+            <li><a href="https://leetcode.com/u/sanjayyt944/" target="_blank" rel="noopener noreferrer" aria-label="LeetCode"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" stroke="none"><title>LeetCode</title><path d="M13.483 0a1.374 1.374 0 0 0-.961.438L7.116 6.226l-3.854 4.126a5.266 5.266 0 0 0-1.209 2.105 5.35 5.35 0 0 0-.125.513 5.527 5.527 0 0 0 .062 2.362 5.83 5.83 0 0 0 .349 1.017 5.939 5.939 0 0 0 1.271 1.541l5.967 5.68c.231.22.502.378.851.325a.763.763 0 0 0 .433-.211l1.622-1.63a.742.742 0 0 0 .21-.497c.01-.183-.06-.356-.188-.492l-5.748-5.32c-1.336-1.236-1.554-2.806-.511-3.876l2.164-2.222c.28-.288.74-.29 1.026-.003l1.838 1.838a.747.747 0 0 0 1.031.023l1.435-1.3c.319-.289.336-.788.037-1.1s-1.077-1.124-1.144-1.19a.743.743 0 0 0-1.057-.008L9.932 7.82l2.176-2.233 4.385-4.502c.214-.22.33-.52.327-.827a1.144 1.144 0 0 0-.324-.817L14.453.513A1.376 1.376 0 0 0 13.483 0z"/><path d="M21.538 11.766c.214-.22.33-.52.327-.827a1.144 1.144 0 0 0-.324-.817l-1.92-1.86a1.376 1.376 0 0 0-.97-.4A1.374 1.374 0 0 0 17.69 8.3l-2.023 2.079-1.338-1.296a.747.747 0 0 0-1.031.023l-1.435 1.3c-.319.289-.336.788-.037 1.1l2.427 2.532c.28.288.74.29 1.026.003l6.265-2.275z"/><path d="M19.789 16.59c-.214.22-.505.353-.82.353h-8.086c-.52 0-.965-.39-1.055-.905a1.168 1.168 0 0 1 1.055-1.353h8.086c.315 0 .606.133.82.353.214.22.33.52.327.827s-.11.606-.327.825z"/></svg></a></li>
+            <li><a href="https://www.linkedin.com/in/sanjay-t2006/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><title>LinkedIn</title><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg></a></li>
+            <li><a href="https://www.instagram.com/sanjay_.t._/" aria-label="Instagram"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><title>Instagram</title><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a></li>
+        </ul>
+    </div>
+
+    <!-- Right Orientation (Email) -->
+    <div class="orientation-right fade-up">
+        <div class="email-side-link">
+            <a href="mailto:sanjayyt944@gmail.com">sanjayyt944@gmail.com</a>
+        </div>
+    </div>
+
+    <main id="content">
+        <!-- ================= HERO SECTION (ANIMATED CALLIGRAPHY YIN YANG) ================= -->
+        <section id="hero" class="hero-editorial">
+            <!-- Animated Pure Vector Calligraphy Yin Yang Vortex (No image, pure clean SVG) -->
+            <div class="hero-yin-yang-layer" aria-hidden="true">
+                <svg class="yin-yang-vortex-svg" viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <radialGradient id="vortexGlow" cx="50%" cy="50%" r="50%">
+                            <stop offset="0%" stop-color="#ffffff" stop-opacity="0.16" />
+                            <stop offset="50%" stop-color="#ffffff" stop-opacity="0.04" />
+                            <stop offset="85%" stop-color="#ffffff" stop-opacity="0" />
+                        </radialGradient>
+                        <linearGradient id="brushLight" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95" />
+                            <stop offset="50%" stop-color="#e2e8f0" stop-opacity="0.85" />
+                            <stop offset="100%" stop-color="#94a3b8" stop-opacity="0.5" />
+                        </linearGradient>
+                        <filter id="vortexFilter" x="-30%" y="-30%" width="160%" height="160%">
+                            <feGaussianBlur stdDeviation="8" result="blur" />
+                            <feMerge>
+                                <feMergeNode in="blur" />
+                                <feMergeNode in="SourceGraphic" />
+                            </feMerge>
+                        </filter>
+                    </defs>
+
+                    <!-- Ambient Glow Behind -->
+                    <circle cx="300" cy="300" r="285" fill="url(#vortexGlow)" />
+
+                    <!-- Layer 1: Outer Swirl & Orbit Streaks (Counter-rotates) -->
+                    <g class="yy-outer-orbit">
+                        <path d="M 300,35 C 445,35 565,155 565,300 C 565,405 490,495 400,540 C 420,500 440,450 440,390 C 440,275 360,175 250,135 C 270,90 285,55 300,35 Z" 
+                              fill="url(#brushLight)" opacity="0.45" />
+                        <path d="M 300,565 C 155,565 35,445 35,300 C 35,195 110,105 200,60 C 180,100 160,150 160,210 C 160,325 240,425 350,465 C 330,510 315,545 300,565 Z" 
+                              fill="#ffffff" opacity="0.25" />
+                        <circle cx="300" cy="300" r="265" stroke="rgba(255,255,255,0.4)" stroke-width="2" stroke-dasharray="120 40 70 60 140 50" fill="none" />
+                        <circle cx="300" cy="300" r="280" stroke="rgba(255,255,255,0.22)" stroke-width="1.5" stroke-dasharray="60 140 50 180" fill="none" />
+                    </g>
+
+                    <!-- Layer 2: Middle Swirling Calligraphy Vortex -->
+                    <g class="yy-middle-vortex">
+                        <path d="M 300,65 C 430,65 535,170 535,300 C 535,420 445,520 330,535 C 375,480 395,410 380,340 C 365,270 320,210 260,170 C 280,120 290,90 300,65 Z" 
+                              fill="url(#brushLight)" opacity="0.75" />
+                        <path d="M 300,535 C 170,535 65,430 65,300 C 65,180 155,80 270,65 C 225,120 205,190 220,260 C 235,330 280,390 340,430 C 320,480 310,510 300,535 Z" 
+                              fill="#ffffff" opacity="0.35" />
+                        <!-- Whisker streaks -->
+                        <path d="M 300,85 A 215,215 0 0 1 515,300" stroke="#ffffff" stroke-width="4.5" stroke-linecap="round" stroke-dasharray="80 30 60 30" fill="none" opacity="0.7" />
+                        <path d="M 300,515 A 215,215 0 0 1 85,300" stroke="#ffffff" stroke-width="4.5" stroke-linecap="round" stroke-dasharray="80 30 60 30" fill="none" opacity="0.7" />
+                        <path d="M 490,220 A 215,215 0 0 1 445,430" stroke="#ffffff" stroke-width="3" stroke-linecap="round" fill="none" opacity="0.5" />
+                        <path d="M 110,380 A 215,215 0 0 1 155,170" stroke="#ffffff" stroke-width="3" stroke-linecap="round" fill="none" opacity="0.5" />
+                    </g>
+
+                    <!-- Layer 3: Core Calligraphy Yin-Yang -->
+                    <g class="yy-core-symbol">
+                        <!-- Luminous Flowing Half -->
+                        <path d="M 300,105 
+                                 A 195,195 0 0,1 300,495 
+                                 A 97.5,97.5 0 0,1 300,300 
+                                 A 97.5,97.5 0 0,0 300,105 Z" 
+                              fill="url(#brushLight)" 
+                              stroke="rgba(255,255,255,0.6)" 
+                              stroke-width="2" />
+
+                        <!-- Deep Obsidian Half -->
+                        <path d="M 300,105 
+                                 A 195,195 0 0,0 300,495 
+                                 A 97.5,97.5 0 0,1 300,300 
+                                 A 97.5,97.5 0 0,0 300,105 Z" 
+                              fill="#090a0f" 
+                              stroke="rgba(255,255,255,0.4)" 
+                              stroke-width="2.5" />
+
+                        <!-- Internal Dynamic Flow Streaks -->
+                        <path d="M 300,130 A 85,85 0 0,1 300,285" stroke="#ffffff" stroke-width="3.5" stroke-dasharray="45 20 20 15" stroke-linecap="round" fill="none" opacity="0.65" />
+                        <path d="M 300,470 A 85,85 0 0,1 300,315" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-dasharray="35 25 15 15" fill="none" opacity="0.45" />
+
+                        <!-- Top Eye: Obsidian in Luminous Half -->
+                        <circle cx="300" cy="202" r="30" fill="#07080b" stroke="rgba(255,255,255,0.7)" stroke-width="2.5" />
+                        <circle cx="300" cy="202" r="9" fill="#ffffff" opacity="0.9" />
+
+                        <!-- Bottom Eye: Luminous Glow in Obsidian Half -->
+                        <circle cx="300" cy="398" r="30" fill="#ffffff" stroke="#ffffff" stroke-width="2" filter="url(#vortexFilter)" />
+                        <circle cx="300" cy="398" r="9" fill="#07080b" />
+                    </g>
+                </svg>
+            </div>
+
+            <!-- Foreground Content Grid -->
+            <div class="hero-grid">
+                <!-- Left Details -->
+                <div class="hero-col-left fade-up">
+                    <span class="hero-script-tag">Hello, I'm</span>
+                    <h1 class="hero-name-title">SANJAY</h1>
+                    <h2 class="hero-role-heading">Curious builder.      Fast learner <br><span class="accent-role">Ships things that work.</span></h2>
+
+                    <div class="hero-btn-group">
+                        <a href="mailto:sanjayyt944@gmail.com" class="main-button hero-cta-btn">Let's Talk</a>
+                        <a href="#projects" class="outline-cta-btn">View Projects</a>
+                    </div>
+                </div>
+
+                <!-- Center Photo Column (Placeholder for Sanjay's Photo) -->
+                <div class="hero-col-center fade-up">
+                    <div class="hero-image-frame">
+                        <div class="hero-photo-placeholder">
+                            <div class="placeholder-border-glow"></div>
+                            <div class="placeholder-inner">
+                                <div class="placeholder-avatar-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                                        <circle cx="12" cy="7" r="4"></circle>
+                                    </svg>
+                                </div>
+                                <span class="placeholder-title">Your Photo Here</span>
+                                <span class="placeholder-path">assets/images/sanjay-photo.png</span>
+                            </div>
+                            <!-- Live user photo will automatically overlay when dropped in -->
+                            <img src="assets/images/sanjay-photo.png" 
+                                 onload="this.classList.add('is-active'); this.parentElement.classList.add('has-photo');" 
+                                 onerror="this.style.display='none';" 
+                                 alt="Sanjay" 
+                                 class="hero-portrait">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column (Inspiration Quote Card) -->
+                <div class="hero-col-right fade-up">
+                    <div class="hero-sparkle-card">
+                        <div class="sparkle-star">✦</div>
+                        <p class="sparkle-quote"><span class="quote-tamil" lang="ta">எண்ணம் போல் வாழ்க்கை.</span><span class="quote-translation" lang="en">— Life is as you think.</span></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= 01. ABOUT SECTION ================= -->
+        <section id="about" class="about">
+            <h2 class="section-heading numbered-heading fade-up">About Me</h2>
+            <div class="about-content fade-up">
+                <div class="about-text">
+                    <p>
+                        Hey, I'm <strong>Sanjay</strong>! I'm someone who gets curious about how things work, then can't rest until I've figured it out and built something with it.
+                    </p>
+                    <p>
+                        Right now I'm deep into AI and data technologies, sharpening my skills a little more every day. Give me a new tool or a tricky problem and I'll pick it up fast and keep going until it works.
+                    </p>
+                    <p>
+                        I like being the teammate who helps out, shares what I know, and pitches in on someone else's work too. If you bring me on board, you'll get someone who takes the work seriously and delivers it properly, every single time.
+                    </p>
+                    <p>Stuff I spend my days on:</p>
+                    <ul class="skills-list">
+                        <li>Generative AI & LLMs</li>
+                        <li>Agentic AI Systems</li>
+                        <li>Machine Learning & Deep Learning</li>
+                        <li>Data Engineering & Pipelines</li>
+                        <li>AI Integration</li>
+                    </ul>
+                </div>
+                <div class="about-stats-grid">
+                    <article class="about-stat-card">
+                        <strong>7+</strong>
+                        <span>Hackathon Participations</span>
+                    </article>
+                    <article class="about-stat-card">
+                        <strong>5+</strong>
+                        <span>Hackathon Wins</span>
+                    </article>
+                    <article class="about-stat-card">
+                        <strong>2</strong>
+                        <span>Internship Experiences</span>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="experience" class="experience-section">
+            <h2 class="section-heading numbered-heading fade-up">Experience</h2>
+            <div class="exp-grid">
+                <article class="exp-card fade-up">
+                    <header class="exp-card-header">
+                        <span class="exp-badge">
+                            <img class="exp-logo" src="assets/images/experience/nit-trichy-logo.png" alt="" aria-hidden="true" loading="lazy" decoding="async">
+                        </span>
+                        <div class="exp-identity">
+                            <span class="exp-company">NIT Tiruchirappalli</span>
+                            <h3 class="exp-role">Summer Intern</h3>
+                        </div>
+                        <span class="exp-date">Jun – Jul 2025</span>
+                    </header>
+                    <p class="exp-summary">
+                        Six weeks in the Department of Computer Applications, working under Dr. S. Saroja on blockchain technology for education.
+                    </p>
+                    <ul class="exp-points">
+                        <li>Learned the fundamentals of blockchain: how distributed ledgers work and why they are trusted.</li>
+                        <li>Authored a paper on how blockchain is used in higher education.</li>
+                        <li>Submitted the work as a formal internship report, "Blockchain Technology for Education Sector".</li>
+                    </ul>
+                    <div class="exp-card-footer">
+                        <button
+                            class="exp-certificate-button"
+                            type="button"
+                            aria-label="View NIT Tiruchirappalli certificate"
+                            data-certificate-src="assets/images/certificates/nit-trichy-internship.jpg"
+                            data-certificate-alt="Internship Certificate from NIT Tiruchirappalli, July 2025">
+                            View certificate
+                        </button>
+                        <div class="exp-tags">
+                            <span class="exp-tag">Blockchain</span>
+                            <span class="exp-tag">Higher Education</span>
+                            <span class="exp-tag">Research Paper</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="exp-card fade-up">
+                    <header class="exp-card-header">
+                        <span class="exp-badge">
+                            <img class="exp-logo" src="assets/images/experience/digidara-logo.png" alt="" aria-hidden="true" loading="lazy" decoding="async">
+                        </span>
+                        <div class="exp-identity">
+                            <span class="exp-company">DigiDARA Technologies Pvt. Ltd.</span>
+                            <h3 class="exp-role">Generative AI Intern</h3>
+                        </div>
+                        <span class="exp-date">May – Jul 2025</span>
+                    </header>
+                    <p class="exp-summary">
+                        Built MindMate, a role-based AI mental wellness assistant that gives students personalised support.
+                    </p>
+                    <ul class="exp-points">
+                        <li>Designed emotion-aware, multi-session conversations using vector embeddings and memory.</li>
+                        <li>Implemented RAG pipelines with LLMs, LangChain and LangGraph.</li>
+                        <li>Worked on the Flask backend and orchestration that tie the AI features together.</li>
+                    </ul>
+                    <div class="exp-card-footer">
+                        <button
+                            class="exp-certificate-button"
+                            type="button"
+                            aria-label="View DigiDARA Technologies certificate"
+                            data-certificate-src="assets/images/certificates/digidara-internship.jpg"
+                            data-certificate-alt="Generative AI Internship Certificate from DigiDARA Technologies, July 2025">
+                            View certificate
+                        </button>
+                        <div class="exp-tags">
+                            <span class="exp-tag">LLMs</span>
+                            <span class="exp-tag">RAG</span>
+                            <span class="exp-tag">Pinecone</span>
+                            <span class="exp-tag">LangChain</span>
+                            <span class="exp-tag">LangGraph</span>
+                            <span class="exp-tag">Flask</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- ================= 02. ROTATING SKILLS SECTION (FIGMA STYLE) ================= -->
+        <section id="skills" class="skills-rotating-section fade-up">
+            <div class="skills-header-area">
+                <h2 class="section-heading numbered-heading">Technical Skills</h2>
+            </div>
+
+            <div class="rotating-skills-wrapper">
+                <!-- Navigation Controls ("see more" / rotate) -->
+                <div class="skills-carousel-controls">
+                    <button class="orbit-control-btn" id="orbitPrev" aria-label="Previous Skill">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+                    </button>
+                    <span class="orbit-control-label">Rotate Skills</span>
+                    <button class="orbit-control-btn" id="orbitNext" aria-label="Next Skill">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+                    </button>
+                </div>
+
+                <!-- The Orbital Arc Stage -->
+                <div class="orbit-stage-container" id="orbitStage" role="region" aria-label="Technical skills carousel" tabindex="0">
+                    <div class="orbit-active-card" id="orbitActiveCard">
+                        <div class="active-card-glow"></div>
+                        <div class="active-card-content">
+                            <div class="active-card-icon" id="activeSkillIcon">
+                                <!-- Populated dynamically by JS -->
+                            </div>
+                            <div class="active-card-text" aria-live="polite" aria-atomic="true">
+                                <div class="active-card-header">
+                                    <h3 class="active-skill-title" id="activeSkillTitle">Python</h3>
+                                    <span class="active-skill-tag" id="activeSkillTag">Core AI & Backend</span>
+                                </div>
+                                <p class="active-skill-desc" id="activeSkillDesc">
+                                    Built RAG pipelines, Flask APIs and agent workflows for MindMate and Syllabex.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="orbit-display">
+                        <div class="skills-orbital-glow" aria-hidden="true"></div>
+                        <div class="orbit-track-ring outer"></div>
+                        <div class="orbit-track-ring inner"></div>
+
+                        <!-- The Rotating Wheel containing the 12 skills -->
+                        <div class="orbit-wheel" id="orbitWheel">
+                        <div class="orbit-node active" data-index="0" data-skill="Python" data-tag="Core AI &amp; Backend" data-desc="Built RAG pipelines, Flask APIs and agent workflows for MindMate and Syllabex." role="button" tabindex="0" aria-label="Python, Core AI and Backend" aria-pressed="true">
+                            <div class="node-icon-wrap">
+                                <img src="assets/images/skills/python.svg" alt="" aria-hidden="true" class="node-svg">
+                            </div>
+                            <span class="node-label">Python</span>
+                        </div>
+                        <div class="orbit-node" data-index="1" data-skill="SQL" data-tag="Data Foundations" data-desc="Queries, joins and aggregations to shape raw data into analysis-ready tables." role="button" tabindex="0" aria-label="SQL, Data Foundations" aria-pressed="false">
+                            <div class="node-icon-wrap">
+                                <img src="assets/images/skills/sql.svg" alt="" aria-hidden="true" class="node-svg">
+                            </div>
+                            <span class="node-label">SQL</span>
+                        </div>
+                        <div class="orbit-node" data-index="2" data-skill="LangChain" data-tag="GenAI &amp; RAG" data-desc="Chained retrieval, prompts and LLMs into working chat systems, including a syllabus-restricted assistant." role="button" tabindex="0" aria-label="LangChain, GenAI and RAG" aria-pressed="false">
+                            <div class="node-icon-wrap">
+                                <img src="assets/images/skills/langchain.svg" alt="" aria-hidden="true" class="node-svg">
+                            </div>
+                            <span class="node-label">LangChain</span>
+                        </div>
+                        <div class="orbit-node" data-index="3" data-skill="LangGraph" data-tag="Multi-Agent Workflows" data-desc="Orchestrated stateful agent flows during my GenAI internship at DigiDARA." role="button" tabindex="0" aria-label="LangGraph, Multi-Agent Workflows" aria-pressed="false">
+                            <div class="node-icon-wrap">
+                                <img src="assets/images/skills/langgraph.svg" alt="" aria-hidden="true" class="node-svg">
+                            </div>
+                            <span class="node-label">LangGraph</span>
+                        </div>
+                        <div class="orbit-node" data-index="4" data-skill="RAG" data-tag="Grounded AI" data-desc="Made answers come only from approved content, which removed hallucinations in Syllabex." role="button" tabindex="0" aria-label="RAG, Grounded AI" aria-pressed="false">
+                            <div class="node-icon-wrap">
+                                <img src="assets/images/skills/rag.svg" alt="" aria-hidden="true" class="node-svg">
+                            </div>
+                            <span class="node-label">RAG</span>
+                        </div>
+                        <div class="orbit-node" data-index="5" data-skill="Vector Databases" data-tag="Semantic Search" data-desc="Used Pinecone embeddings to give MindMate emotion-aware memory across sessions." role="button" tabindex="0" aria-label="Vector Databases, Semantic Search" aria-pressed="false">
+                            <div class="node-icon-wrap">
+                                <img src="assets/images/skills/pinecone.svg" alt="" aria-hidden="true" class="node-svg">
+                            </div>
+                            <span class="node-label">Vector DBs</span>
+                        </div>
+                        <div class="orbit-node" data-index="6" data-skill="MCP" data-tag="Tool Integration" data-desc="Built custom MCP servers so AI assistants can use real apps and APIs." role="button" tabindex="0" aria-label="MCP, Tool Integration" aria-pressed="false">
+                            <div class="node-icon-wrap">
+                                <img src="assets/images/skills/mcp.svg" alt="" aria-hidden="true" class="node-svg">
+                            </div>
+                            <span class="node-label">MCP</span>
+                        </div>
+                        <div class="orbit-node" data-index="7" data-skill="Flask" data-tag="Backend APIs" data-desc="Served AI features with secure authentication and role-based access." role="button" tabindex="0" aria-label="Flask, Backend APIs" aria-pressed="false">
+                            <div class="node-icon-wrap">
+                                <img src="assets/images/skills/flask.svg" alt="" aria-hidden="true" class="node-svg">
+                            </div>
+                            <span class="node-label">Flask</span>
+                        </div>
+                        <div class="orbit-node" data-index="8" data-skill="Hugging Face &amp; Ollama" data-tag="Model Deployment" data-desc="Ran local models with RAG so the app works without relying on external APIs." role="button" tabindex="0" aria-label="Hugging Face and Ollama, Model Deployment" aria-pressed="false">
+                            <div class="node-icon-wrap dual-logo">
+                                <img src="assets/images/skills/huggingface.svg" alt="" aria-hidden="true" class="node-svg">
+                                <img src="assets/images/skills/ollama.svg" alt="" aria-hidden="true" class="node-svg">
+                            </div>
+                            <span class="node-label">HF &amp; Ollama</span>
+                        </div>
+                        <div class="orbit-node" data-index="9" data-skill="Prompt Engineering" data-tag="LLM Control" data-desc="Designed prompts that keep responses safe, on-topic and consistent." role="button" tabindex="0" aria-label="Prompt Engineering, LLM Control" aria-pressed="false">
+                            <div class="node-icon-wrap">
+                                <img src="assets/images/skills/prompt.svg" alt="" aria-hidden="true" class="node-svg">
+                            </div>
+                            <span class="node-label">Prompt Eng.</span>
+                        </div>
+                        <div class="orbit-node" data-index="10" data-skill="Git" data-tag="Version Control" data-desc="Branching, pull requests and team collaboration on hackathon projects." role="button" tabindex="0" aria-label="Git, Version Control" aria-pressed="false">
+                            <div class="node-icon-wrap">
+                                <img src="assets/images/skills/git.svg" alt="" aria-hidden="true" class="node-svg">
+                            </div>
+                            <span class="node-label">Git</span>
+                        </div>
+                        <div class="orbit-node" data-index="11" data-skill="Linux" data-tag="OS &amp; CLI" data-desc="Shell workflows, environment setup and deployment." role="button" tabindex="0" aria-label="Linux, OS and CLI" aria-pressed="false">
+                            <div class="node-icon-wrap">
+                                <img src="assets/images/skills/linux.svg" alt="" aria-hidden="true" class="node-svg">
+                            </div>
+                            <span class="node-label">Linux</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= 03. PROJECTS SECTION ================= -->
+        <section id="projects" class="work">
+            <h2 class="section-heading numbered-heading fade-up">Projects</h2>
+
+            <h3 class="proj-section-heading fade-up">Featured projects</h3>
+            <div class="proj-featured-list">
+                <article class="proj-featured fade-up">
+                    <div class="proj-preview">
+                        <span class="proj-placeholder" aria-hidden="true">MM</span>
+                        <img class="proj-preview-img" src="assets/images/projects/mindmate.png" alt="MindMate AI mental wellness assistant project preview" loading="lazy" decoding="async">
+                    </div>
+                    <div class="proj-content">
+                        <div class="proj-meta">
+                            <span class="proj-featured-label">Featured</span>
+                            <span class="proj-number">01</span>
+                        </div>
+                        <h4 class="proj-title">MindMate</h4>
+                        <p class="proj-summary">A role-based AI mental wellness assistant that supports students with personalised care.</p>
+                        <ul class="proj-points">
+                            <li>Built role-based support for students.</li>
+                            <li>Designed emotion-aware, multi-session conversations using vector embeddings and memory.</li>
+                            <li>Combined local Ollama models, RAG pipelines and secure authentication during my GenAI internship at DigiDARA.</li>
+                        </ul>
+                        <ul class="proj-tags" aria-label="Technologies used">
+                            <li>Python</li><li>Flask</li><li>MongoDB</li><li>Pinecone</li><li>LangChain</li><li>LangGraph</li><li>Ollama</li>
+                        </ul>
+                        <div class="proj-actions">
+                            <a class="proj-link" href="https://github.com/sanjay-aitech/MIND_MATE" target="_blank" rel="noopener noreferrer">GitHub</a>
+                            <a class="proj-link" href="#" target="_blank" rel="noopener noreferrer">Live Demo</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="proj-featured fade-up">
+                    <div class="proj-preview">
+                        <span class="proj-placeholder" aria-hidden="true">SX</span>
+                        <img class="proj-preview-img" src="assets/images/projects/syllabex.png" alt="Syllabex syllabus-restricted academic AI assistant project preview" loading="lazy" decoding="async">
+                    </div>
+                    <div class="proj-content">
+                        <div class="proj-meta">
+                            <span class="proj-featured-label">Featured</span>
+                            <span class="proj-number">02</span>
+                        </div>
+                        <h4 class="proj-title">Syllabex</h4>
+                        <p class="proj-summary">A syllabus-restricted AI assistant that answers from institution-approved academic content.</p>
+                        <ul class="proj-points">
+                            <li>Grounded answers in approved materials to prevent hallucinations and internet leakage.</li>
+                            <li>Added role-based access for students, faculty and administrators.</li>
+                            <li>Included secure authentication and audit-ready logging for trustworthy education workflows.</li>
+                        </ul>
+                        <ul class="proj-tags" aria-label="Technologies used">
+                            <li>LangChain</li><li>Pinecone</li><li>Groq API</li><li>RAG</li>
+                        </ul>
+                        <div class="proj-actions">
+                            <a class="proj-link" href="https://github.com/mathavmady/RagBot" target="_blank" rel="noopener noreferrer">GitHub</a>
+                            <a class="proj-link" href="#" target="_blank" rel="noopener noreferrer">Live Demo</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="proj-featured fade-up">
+                    <div class="proj-preview">
+                        <span class="proj-placeholder" aria-hidden="true">MA</span>
+                        <img class="proj-preview-img" src="assets/images/projects/multi-agent.png" alt="Multi-agent system for college administration project preview" loading="lazy" decoding="async">
+                    </div>
+                    <div class="proj-content">
+                        <div class="proj-meta">
+                            <span class="proj-featured-label">Featured</span>
+                            <span class="proj-number">03</span>
+                        </div>
+                        <h4 class="proj-title">Multi-Agent System for College</h4>
+                        <p class="proj-summary">A central AI manager creates task-specific agents to handle college administration through natural language.</p>
+                        <ul class="proj-points">
+                            <li>Creates sub-agents based on each user's query.</li>
+                            <li>Can route student-data requests to agents that read and update college databases.</li>
+                            <li>Designed to help manage student, teacher and other administrative data through conversation.</li>
+                        </ul>
+                        <ul class="proj-tags" aria-label="Technologies used">
+                            <li>Multi-Agent</li><li>LLM</li><li>Database</li><li>Framework (add later)</li>
+                        </ul>
+                        <div class="proj-actions">
+                            <a class="proj-link" href="#" target="_blank" rel="noopener noreferrer">GitHub</a>
+                            <a class="proj-link" href="#" target="_blank" rel="noopener noreferrer">Live Demo</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <h3 class="proj-section-heading fade-up">More projects</h3>
+            <div class="proj-grid">
+                <article class="proj-card fade-up">
+                    <div class="proj-card-topline">
+                        <span class="proj-category">GenAI · Agentic AI</span>
+                        <a class="proj-github" href="#" target="_blank" rel="noopener noreferrer" aria-label="SewaSetu on GitHub">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .8a11.2 11.2 0 0 0-3.54 21.82c.56.1.76-.24.76-.54v-2.1c-3.1.68-3.76-1.32-3.76-1.32-.5-1.3-1.24-1.65-1.24-1.65-1.02-.7.08-.69.08-.69 1.13.08 1.72 1.16 1.72 1.16 1 .1.7 2.84 4.82 2.84v-1.8c-2.52-.3-5.17-1.26-5.17-5.6 0-1.24.45-2.25 1.17-3.04-.12-.3-.51-1.43.11-2.99 0 0 .96-.3 3.08 1.16a10.7 10.7 0 0 1 5.6 0c2.12-1.44 3.08-1.16 3.08-1.16.62 1.56.23 2.69.11 2.99.73.79 1.17 1.8 1.17 3.04 0 4.35-2.65 5.3-5.18 5.59v2.43c0 .3.2.65.77.54A11.2 11.2 0 0 0 12 .8Z"/></svg>
+                        </a>
+                    </div>
+                    <h4 class="proj-card-title">SewaSetu: AI-powered government pension portal</h4>
+                    <p class="proj-card-description">Two MCP servers power a citizen chatbot for pension applications and a block-officer workflow for eligibility checks and processing.</p>
+                    <ul class="proj-tags" aria-label="Technologies used"><li>MCP</li><li>Chatbot</li><li>Python</li></ul>
+                </article>
+
+                <article class="proj-card fade-up">
+                    <div class="proj-card-topline">
+                        <span class="proj-category">Audio · ML</span>
+                        <a class="proj-github" href="https://github.com/sanjay-aitech/AI-Generated-Voice-Detection" target="_blank" rel="noopener noreferrer" aria-label="AI Voice Detection on GitHub">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .8a11.2 11.2 0 0 0-3.54 21.82c.56.1.76-.24.76-.54v-2.1c-3.1.68-3.76-1.32-3.76-1.32-.5-1.3-1.24-1.65-1.24-1.65-1.02-.7.08-.69.08-.69 1.13.08 1.72 1.16 1.72 1.16 1 .1.7 2.84 4.82 2.84v-1.8c-2.52-.3-5.17-1.26-5.17-5.6 0-1.24.45-2.25 1.17-3.04-.12-.3-.51-1.43.11-2.99 0 0 .96-.3 3.08 1.16a10.7 10.7 0 0 1 5.6 0c2.12-1.44 3.08-1.16 3.08-1.16.62 1.56.23 2.69.11 2.99.73.79 1.17 1.8 1.17 3.04 0 4.35-2.65 5.3-5.18 5.59v2.43c0 .3.2.65.77.54A11.2 11.2 0 0 0 12 .8Z"/></svg>
+                        </a>
+                    </div>
+                    <h4 class="proj-card-title">AI Voice Detection</h4>
+                    <p class="proj-card-description">Built for the GUVI/HCL AI Impact Buildathon, this API classifies Base64 MP3 samples in Tamil, English, Hindi, Malayalam and Telugu, returning a label, confidence score and feature-based explanation behind an API key.</p>
+                    <ul class="proj-tags" aria-label="Technologies used"><li>FastAPI</li><li>ML</li><li>Audio</li></ul>
+                </article>
+
+                <article class="proj-card fade-up">
+                    <div class="proj-card-topline">
+                        <span class="proj-category">ML · IoT</span>
+                        <a class="proj-github" href="#" target="_blank" rel="noopener noreferrer" aria-label="BeatRescue on GitHub">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .8a11.2 11.2 0 0 0-3.54 21.82c.56.1.76-.24.76-.54v-2.1c-3.1.68-3.76-1.32-3.76-1.32-.5-1.3-1.24-1.65-1.24-1.65-1.02-.7.08-.69.08-.69 1.13.08 1.72 1.16 1.72 1.16 1 .1.7 2.84 4.82 2.84v-1.8c-2.52-.3-5.17-1.26-5.17-5.6 0-1.24.45-2.25 1.17-3.04-.12-.3-.51-1.43.11-2.99 0 0 .96-.3 3.08 1.16a10.7 10.7 0 0 1 5.6 0c2.12-1.44 3.08-1.16 3.08-1.16.62 1.56.23 2.69.11 2.99.73.79 1.17 1.8 1.17 3.04 0 4.35-2.65 5.3-5.18 5.59v2.43c0 .3.2.65.77.54A11.2 11.2 0 0 0 12 .8Z"/></svg>
+                        </a>
+                    </div>
+                    <h4 class="proj-card-title">BeatRescue (ML side)</h4>
+                    <p class="proj-card-description">A geophone and ESP32 classifier for scratches and taps versus machines, footsteps and environmental noise, sampled at 200 Hz in 256-sample windows. More samples are being collected.</p>
+                    <ul class="proj-tags" aria-label="Technologies used"><li>Random Forest</li><li>ESP32</li><li>Geophone</li><li>Python</li></ul>
+                </article>
+            </div>
+
+            <h3 class="proj-fun-heading fade-up">Just for fun</h3>
+            <div class="proj-fun-grid">
+                <article class="proj-fun fade-up">
+                    <span class="proj-fun-icon" aria-hidden="true">🎅</span>
+                    <h4 class="proj-fun-title">Santa Pair Guessing Game</h4>
+                    <p class="proj-fun-description">Enter an even number of names for random pairs, an animated reveal and pairing history saved to Excel.</p>
+                    <ul class="proj-tags" aria-label="Technologies used"><li>Flask</li><li>JavaScript</li><li>pandas</li><li>openpyxl</li></ul>
+                </article>
+                <article class="proj-fun fade-up">
+                    <span class="proj-fun-icon" aria-hidden="true">🔤</span>
+                    <h4 class="proj-fun-title">Hangman</h4>
+                    <p class="proj-fun-description">A Flask word game where you guess the name of a classmate, one letter at a time.</p>
+                    <ul class="proj-tags" aria-label="Technologies used"><li>Flask</li><li>JavaScript</li></ul>
+                </article>
+                <article class="proj-fun fade-up">
+                    <span class="proj-fun-icon" aria-hidden="true">💐</span>
+                    <h4 class="proj-fun-title">ASCII Lily Bouquet</h4>
+                    <p class="proj-fun-description">An animated birthday page with a 3D ASCII lily bouquet rendered using WebGL and Canvas.</p>
+                    <ul class="proj-tags" aria-label="Technologies used"><li>WebGL</li><li>Canvas</li><li>JavaScript</li></ul>
+                    <p class="proj-credit-line"><a class="proj-credit" href="https://github.com/Devansh-Singhal/send-a-bouquet" target="_blank" rel="noopener noreferrer">Rendering engine adapted from the open-source send-a-bouquet project by Devansh Singhal.</a></p>
+                </article>
+            </div>
+
+            <div class="proj-all-wrap fade-up">
+                <a class="proj-all-link" href="https://github.com/sanjay-aitech" target="_blank" rel="noopener noreferrer">View all projects on GitHub</a>
+            </div>
+        </section>
+        <!-- ================= 04. ACHIEVEMENTS & CERTIFICATIONS ================= -->
+        <section id="achievements" class="achievements-section fade-up">
+            <h2 class="section-heading numbered-heading">Achievements &amp; Certifications</h2>
+
+            <div
+                class="achievement-carousel is-paused"
+                id="achievementCarousel"
+                role="region"
+                aria-label="Achievements"
+                tabindex="0">
+                <div
+                    class="achievement-viewport"
+                    id="achievementViewport"
+                    aria-live="polite"
+                    aria-atomic="true"></div>
+                <div class="achievement-progress-track" aria-hidden="true">
+                    <span class="achievement-progress-bar" id="achievementProgressBar"></span>
+                </div>
+                <div class="achievement-controls">
+                    <button class="achievement-arrow" id="achievementPrevious" type="button" aria-label="Previous achievement">
+                        <span aria-hidden="true">&larr;</span>
+                    </button>
+                    <div class="achievement-dots" id="achievementDots" role="group" aria-label="Choose an achievement"></div>
+                    <button class="achievement-arrow" id="achievementNext" type="button" aria-label="Next achievement">
+                        <span aria-hidden="true">&rarr;</span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="certifications-block" id="certificates">
+                <h3 class="certifications-heading">Certifications</h3>
+                <div class="certifications-grid">
+                    <article class="certification-card">
+                        <div class="certification-copy">
+                            <h4>Data Analysis with Python</h4>
+                            <p>freeCodeCamp</p>
+                        </div>
+                        <a class="certification-view" href="assets/images/certificates/Data Analysis with Python.pdf" target="_blank" rel="noopener noreferrer" aria-label="View Data Analysis with Python certificate">View</a>
+                    </article>
+                    <article class="certification-card">
+                        <div class="certification-copy">
+                            <h4>Python</h4>
+                            <p>GeeksforGeeks</p>
+                        </div>
+                        <a class="certification-view" href="assets/images/certificates/PYTHON CERTIFICATE.pdf" target="_blank" rel="noopener noreferrer" aria-label="View Python certificate">View</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= 05. BUILT FOR OTHERS ================= -->
+        <section id="my-works" class="my-works-section" aria-labelledby="built-others-heading">
+            <div class="built-others-heading">
+                <h2 class="section-heading numbered-heading built-others-reveal-target" id="built-others-heading">Built for Others</h2>
+                <p class="section-subtitle built-others-reveal-target">Times I teamed up or stepped in to make someone's work easier.</p>
+            </div>
+
+            <div class="built-others-grid">
+                <article class="built-others-card built-others-reveal-target">
+                    <a class="built-others-screenshot" href="assets/images/helping/student-website.png" target="_blank" rel="noopener noreferrer" aria-label="Open full screenshot: Student Information Website">
+                        <img src="assets/images/helping/student-website.png" alt="Screenshot of the Student Information Website" loading="lazy" decoding="async">
+                    </a>
+                    <span class="built-others-tag">For College Staff</span>
+                    <h3 class="built-others-title">Student Information Website</h3>
+                    <p class="built-others-description">Helped a staff member build a site holding class details like marks and achievements. A teacher searches a register number and sees that student's full record.</p>
+                </article>
+
+                <article class="built-others-card built-others-reveal-target">
+                    <a class="built-others-screenshot" href="assets/images/helping/text-rewriter.png" target="_blank" rel="noopener noreferrer" aria-label="Open full screenshot: Emotion-Based Text Rewriter">
+                        <img src="assets/images/helping/text-rewriter.png" alt="Screenshot of the Emotion-Based Text Rewriter" loading="lazy" decoding="async">
+                    </a>
+                    <span class="built-others-tag">For a Friend</span>
+                    <h3 class="built-others-title">Emotion-Based Text Rewriter</h3>
+                    <p class="built-others-description">Built a tool where you enter text, pick an emotion, and get it rewritten in that tone.</p>
+                </article>
+
+                <article class="built-others-card built-others-reveal-target">
+                    <a class="built-others-screenshot" href="assets/images/helping/excel-skill.png" target="_blank" rel="noopener noreferrer" aria-label="Open full screenshot: Excel Insights Claude Skill">
+                        <img src="assets/images/helping/excel-skill.png" alt="Screenshot of the Excel Insights Claude Skill" loading="lazy" decoding="async">
+                    </a>
+                    <span class="built-others-tag">For My Brother</span>
+                    <h3 class="built-others-title">Excel Insights Claude Skill</h3>
+                    <p class="built-others-description">Built a Claude skill for his daily work: taking Excel data, processing it and pulling out insights.</p>
+                </article>
+
+                <article class="built-others-card built-others-reveal-target">
+                    <a class="built-others-screenshot" href="assets/images/helping/msme-support.png" target="_blank" rel="noopener noreferrer" aria-label="Open full screenshot: MSME Project Support">
+                        <img src="assets/images/helping/msme-support.png" alt="Screenshot of MSME Project Support" loading="lazy" decoding="async">
+                    </a>
+                    <span class="built-others-tag">For My Seniors · Team Support</span>
+                    <h3 class="built-others-title">MSME Project Support</h3>
+                    <p class="built-others-description">Supported my seniors' MSME project by preparing documents, billing and presentations.</p>
+                </article>
+
+                <article class="built-others-card built-others-reveal-target">
+                    <a class="built-others-screenshot" href="assets/images/helping/nptel-downloader.png" target="_blank" rel="noopener noreferrer" aria-label="Open full screenshot: NPTEL Video Downloader">
+                        <img src="assets/images/helping/nptel-downloader.png" alt="Screenshot of the NPTEL Video Downloader" loading="lazy" decoding="async">
+                    </a>
+                    <span class="built-others-tag">With a Friend · Teamwork</span>
+                    <h3 class="built-others-title">NPTEL Video Downloader</h3>
+                    <p class="built-others-description">Built a web scraper together that finds and downloads NPTEL lecture videos for offline study.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- ================= 06. CONTACT ME SECTION ================= -->
+        <section id="contact" class="contact-section" aria-labelledby="contact-title">
+            <div class="contact-heading-wrap">
+                <h2 class="contact-title contact-reveal-target" id="contact-title">CONTACT ME</h2>
+                <p class="contact-intro contact-reveal-target">Have a role or project in mind? Reach out and let's talk.</p>
+            </div>
+
+            <div class="contact-columns contact-reveal-target">
+                <article class="contact-panel contact-get-in-touch">
+                    <h3 class="contact-panel-heading">GET IN TOUCH</h3>
+                    <p class="contact-panel-copy">For job openings, projects or just a hello. I'd be glad to hear from you.</p>
+                    <a class="contact-email" href="mailto:sanjayyt944@gmail.com">sanjayyt944@gmail.com</a>
+                    <button class="contact-copy-button" id="copyEmailButton" type="button" aria-describedby="copyEmailStatus">
+                        <span id="copyEmailLabel">Copy email</span>
+                    </button>
+                    <span class="contact-visually-hidden" id="copyEmailStatus" aria-live="polite" aria-atomic="true"></span>
+                </article>
+
+                <div class="contact-details-stack">
+                    <article class="contact-panel contact-resume">
+                        <h3 class="contact-panel-heading">MY RESUME</h3>
+                        <p class="contact-panel-copy">My skills, experience and projects in one place.</p>
+                        <div class="contact-button-row">
+                            <a class="contact-button contact-button-primary" href="assets/resume/Sanjay_Resume.pdf" target="_blank" rel="noopener noreferrer">View Resume</a>
+                            <a class="contact-button contact-button-secondary" href="assets/resume/Sanjay_Resume.pdf" download="Sanjay_Resume.pdf">Download Resume</a>
+                        </div>
+                    </article>
+
+                    <article class="contact-panel contact-hiring">
+                        <h3 class="contact-panel-heading">HIRING?</h3>
+                        <p class="contact-panel-copy">Open to fresher roles in GenAI engineering, data engineering and data analytics. Chennai preferred.</p>
+                        <a class="contact-button contact-button-primary" href="mailto:sanjayyt944@gmail.com?subject=Opportunity%20for%20Sanjay">Send Message</a>
+                    </article>
+                </div>
+
+                <nav class="contact-socials" aria-label="Contact links">
+                    <a class="contact-social-link" href="https://www.linkedin.com/in/sanjay-t2006/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
+                        <img class="contact-social-icon" src="assets/images/contact/linkedin.svg" alt="" aria-hidden="true">
+                    </a>
+                    <a class="contact-social-link" href="https://github.com/sanjay-aitech" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
+                        <img class="contact-social-icon" src="assets/images/contact/github.svg" alt="" aria-hidden="true">
+                    </a>
+                    <a class="contact-social-link contact-email-icon" href="mailto:sanjayyt944@gmail.com" aria-label="Email Sanjay">
+                        <span aria-hidden="true">@</span>
+                    </a>
+                </nav>
+            </div>
+
+            <div class="contact-closing contact-reveal-target">
+                <p class="contact-closing-title">LET'S WORK TOGETHER.</p>
+                <a class="contact-closing-link" href="mailto:sanjayyt944@gmail.com">
+                    <span>Have an opening?</span>
+                    <span class="contact-arrow" aria-hidden="true">
+                        <span class="contact-arrow-line"></span>
+                    </span>
+                    <span>Say hello</span>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="contact-footer">
+        <nav class="contact-footer-links" aria-label="Footer links">
+            <a href="mailto:sanjayyt944@gmail.com">Email</a>
+            <a href="https://www.linkedin.com/in/sanjay-t2006/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="https://github.com/sanjay-aitech" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="assets/resume/Sanjay_Resume.pdf" target="_blank" rel="noopener noreferrer">Resume</a>
+        </nav>
+        <p class="contact-copyright">© 2026 Sanjay</p>
+    </footer>
+
+    <div
+        class="certificate-lightbox"
+        id="certificateLightbox"
+        role="dialog"
+        aria-modal="true"
+        aria-label="Certificate preview"
+        aria-hidden="true">
+        <button class="certificate-lightbox-close" id="certificateLightboxClose" type="button" aria-label="Close certificate preview">
+            <span aria-hidden="true">&times;</span>
+        </button>
+        <img class="certificate-lightbox-image" id="certificateLightboxImage" src="" alt="">
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

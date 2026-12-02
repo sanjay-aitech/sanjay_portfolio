@@ -1,0 +1,100 @@
+<svg class="yin-yang-art" viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Soft Glow Filter -->
+    <filter id="yyGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <!-- Deep Ambient Glow -->
+    <radialGradient id="vortexGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="var(--accent)" stop-opacity="0.12" />
+      <stop offset="50%" stop-color="var(--accent)" stop-opacity="0.04" />
+      <stop offset="80%" stop-color="var(--accent)" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Brushstroke Gradients -->
+    <linearGradient id="strokeGradLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95" />
+      <stop offset="60%" stop-color="#e2e8f0" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#94a3b8" stop-opacity="0.4" />
+    </linearGradient>
+
+    <linearGradient id="strokeGradDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" stop-opacity="0.9" />
+      <stop offset="50%" stop-color="#1e293b" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#334155" stop-opacity="0.5" />
+    </linearGradient>
+  </defs>
+
+  <!-- Ambient Backdrop Aura -->
+  <circle cx="300" cy="300" r="280" fill="url(#vortexGlow)" />
+
+  <!-- Layer 1: Outer Fast Swirling Ink Streaks -->
+  <g class="yy-layer-outer-swirl" filter="url(#yyGlow)">
+    <!-- Swirl Arc 1 -->
+    <path d="M 300,30 C 450,30 570,150 570,300 C 570,410 495,505 400,550 C 420,510 440,460 440,400 C 440,280 360,180 250,140 C 270,90 285,55 300,30 Z" 
+          fill="url(#strokeGradLight)" opacity="0.6" />
+    <!-- Counter Swirl Arc 2 -->
+    <path d="M 300,570 C 150,570 30,450 30,300 C 30,190 105,95 200,50 C 180,90 160,140 160,200 C 160,320 240,420 350,460 C 330,510 315,545 300,570 Z" 
+          fill="var(--accent)" opacity="0.35" />
+    
+    <!-- Fine Calligraphy Ring Streaks -->
+    <circle cx="300" cy="300" r="260" stroke="var(--accent)" stroke-width="2" stroke-dasharray="140 40 80 50 120 60" fill="none" opacity="0.3" />
+    <circle cx="300" cy="300" r="275" stroke="var(--accent)" stroke-width="1.5" stroke-dasharray="80 120 40 160" fill="none" opacity="0.2" />
+    <circle cx="300" cy="300" r="245" stroke="var(--accent)" stroke-width="3" stroke-dasharray="200 90 60 70" fill="none" opacity="0.25" />
+  </g>
+
+  <!-- Layer 2: Middle Swirling Vortex Brushes -->
+  <g class="yy-layer-middle-vortex" filter="url(#yyGlow)">
+    <!-- Calligraphic Brush Arc 1 -->
+    <path d="M 300,65 C 430,65 535,170 535,300 C 535,420 445,520 330,535 C 375,480 395,410 380,340 C 365,270 320,210 260,170 C 280,120 290,90 300,65 Z" 
+          fill="url(#strokeGradLight)" opacity="0.75" />
+    <!-- Calligraphic Brush Arc 2 -->
+    <path d="M 300,535 C 170,535 65,430 65,300 C 65,180 155,80 270,65 C 225,120 205,190 220,260 C 235,330 280,390 340,430 C 320,480 310,510 300,535 Z" 
+          fill="var(--accent)" opacity="0.4" />
+
+    <!-- Trailing Brush Whiskers -->
+    <path d="M 300,85 A 215,215 0 0 1 515,300" stroke="var(--accent)" stroke-width="5" stroke-linecap="round" stroke-dasharray="90 30 50 40" fill="none" opacity="0.6" />
+    <path d="M 300,515 A 215,215 0 0 1 85,300" stroke="var(--accent)" stroke-width="5" stroke-linecap="round" stroke-dasharray="90 30 50 40" fill="none" opacity="0.6" />
+    <path d="M 490,230 A 215,215 0 0 1 450,420" stroke="var(--accent)" stroke-width="3" stroke-linecap="round" fill="none" opacity="0.4" />
+    <path d="M 110,370 A 215,215 0 0 1 150,180" stroke="var(--accent)" stroke-width="3" stroke-linecap="round" fill="none" opacity="0.4" />
+  </g>
+
+  <!-- Layer 3: Core Calligraphy Yin-Yang -->
+  <g class="yy-layer-core">
+    <!-- Light Halve (Flowing S-Curve with brush tail) -->
+    <path d="M 300,110 
+             A 190,190 0 0,1 300,490 
+             A 95,95 0 0,1 300,300 
+             A 95,95 0 0,0 300,110 Z" 
+          fill="url(#strokeGradLight)" 
+          stroke="rgba(255,255,255,0.4)" 
+          stroke-width="2" 
+          filter="url(#yyGlow)" />
+
+    <!-- Dark Halve (Obsidian / Contrast with highlighted edge) -->
+    <path d="M 300,110 
+             A 190,190 0 0,0 300,490 
+             A 95,95 0 0,1 300,300 
+             A 95,95 0 0,0 300,110 Z" 
+          fill="#0c0e14" 
+          stroke="rgba(255,255,255,0.3)" 
+          stroke-width="2.5" />
+
+    <!-- Brushstroke Streaks Inside Core -->
+    <path d="M 300,130 A 80,80 0 0,1 300,280" stroke="#ffffff" stroke-width="3" stroke-dasharray="40 20 15 10" stroke-linecap="round" fill="none" opacity="0.5" />
+    <path d="M 300,470 A 80,80 0 0,1 300,320" stroke="#ffffff" stroke-width="2.5" stroke-dasharray="30 25 10 15" stroke-linecap="round" fill="none" opacity="0.4" />
+
+    <!-- Top Eye (Dark eye inside Light Halve) with glowing halo -->
+    <circle cx="300" cy="205" r="28" fill="#0a0a0e" stroke="rgba(255,255,255,0.5)" stroke-width="2" />
+    <circle cx="300" cy="205" r="8" fill="#ffffff" opacity="0.7" />
+
+    <!-- Bottom Eye (Light glowing eye inside Dark Halve) -->
+    <circle cx="300" cy="395" r="28" fill="#ffffff" filter="url(#yyGlow)" />
+    <circle cx="300" cy="395" r="8" fill="#0a0a0e" />
+  </g>
+</svg>
