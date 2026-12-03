@@ -616,6 +616,14 @@ document.addEventListener('DOMContentLoaded', () => {
                 initials: 'ZenAI'
             }
         ];
+        const achievementImageCache = new Map();
+        achievements.forEach((achievement, index) => {
+            const image = new Image();
+            image.decoding = 'async';
+            image.fetchPriority = index === 0 ? 'high' : 'low';
+            image.src = achievement.image;
+            achievementImageCache.set(achievement.image, image);
+        });
         const reducedMotionPreference = window.matchMedia('(prefers-reduced-motion: reduce)');
         const autoplayDelay = 4000;
         const transitionDuration = 450;
@@ -646,12 +654,12 @@ document.addEventListener('DOMContentLoaded', () => {
             const image = document.createElement('img');
             image.className = 'achievement-slide-image';
             image.alt = achievement.alt;
-            image.loading = 'lazy';
+            image.loading = 'eager';
             image.decoding = 'async';
             image.addEventListener('load', () => {
                 if (image.naturalWidth > 0) image.classList.add('is-loaded');
             });
-            image.src = achievement.image;
+            image.src = achievementImageCache.get(achievement.image)?.src || achievement.image;
             if (image.complete && image.naturalWidth > 0) image.classList.add('is-loaded');
 
             imageFrame.append(placeholder, image);
