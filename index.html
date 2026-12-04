@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sanjay Portfolio</title>
+    <link rel="preload" as="image" href="assets/images/sanjay-photo.png" fetchpriority="high">
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -193,7 +194,10 @@
                                 <span class="placeholder-path">assets/images/sanjay-photo.png</span>
                             </div>
                             <!-- Live user photo will automatically overlay when dropped in -->
-                            <img src="assets/images/sanjay-photo.png" 
+                            <img src="assets/images/sanjay-photo.png"
+                                 loading="eager"
+                                 decoding="async"
+                                 fetchpriority="high"
                                  onload="this.classList.add('is-active'); this.parentElement.classList.add('has-photo');" 
                                  onerror="this.style.display='none';" 
                                  alt="Sanjay" 
