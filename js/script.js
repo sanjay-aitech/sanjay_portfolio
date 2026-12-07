@@ -8,6 +8,117 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     }
 
+    const heroWinText = document.getElementById('heroWinText');
+    const heroWinDots = Array.from(document.querySelectorAll('.hero-win-dot'));
+    const heroHighlights = [
+        'SIH 2025: National Finalist',
+        'CMR Hackfest 3.0: 1st Runner-Up',
+        'AMD Slingshot 2026: Top 10 Team, Tamil Nadu',
+        'AI Impact Buildathon (GUVI & HCL): National Finalist',
+        'VIT Bhopal Health Hackathon: Final Round'
+    ];
+
+    if (heroWinText && heroWinDots.length === heroHighlights.length) {
+        const reducedMotionPreference = window.matchMedia('(prefers-reduced-motion: reduce)');
+        let currentHighlight = 0;
+        let rotationTimer = null;
+        let transitionTimer = null;
+        let isHovered = false;
+
+        const updateHeroWinDots = () => {
+            heroWinDots.forEach((dot, index) => {
+                if (index === currentHighlight) {
+                    dot.setAttribute('aria-current', 'true');
+                } else {
+                    dot.removeAttribute('aria-current');
+                }
+            });
+        };
+
+        const showHeroHighlight = (index, animate) => {
+            const nextIndex = (index + heroHighlights.length) % heroHighlights.length;
+            currentHighlight = nextIndex;
+            updateHeroWinDots();
+
+            if (transitionTimer !== null) {
+                window.clearTimeout(transitionTimer);
+                transitionTimer = null;
+            }
+
+            if (!animate || reducedMotionPreference.matches) {
+                heroWinText.classList.remove('is-changing');
+                heroWinText.textContent = heroHighlights[nextIndex];
+                return;
+            }
+
+            heroWinText.classList.add('is-changing');
+            transitionTimer = window.setTimeout(() => {
+                heroWinText.textContent = heroHighlights[nextIndex];
+                window.requestAnimationFrame(() => {
+                    heroWinText.classList.remove('is-changing');
+                    transitionTimer = null;
+                });
+            }, 200);
+        };
+
+        const stopHeroRotation = () => {
+            if (rotationTimer !== null) {
+                window.clearInterval(rotationTimer);
+                rotationTimer = null;
+            }
+        };
+
+        const startHeroRotation = () => {
+            if (reducedMotionPreference.matches || isHovered || document.hidden || rotationTimer !== null) return;
+            rotationTimer = window.setInterval(() => {
+                showHeroHighlight(currentHighlight + 1, true);
+            }, 3500);
+        };
+
+        heroWinDots.forEach((dot, index) => {
+            dot.addEventListener('click', () => {
+                showHeroHighlight(index, true);
+                stopHeroRotation();
+                startHeroRotation();
+            });
+        });
+
+        const heroCards = heroWinText.closest('.hero-col-right');
+        if (heroCards) {
+            heroCards.addEventListener('mouseenter', () => {
+                isHovered = true;
+                stopHeroRotation();
+            });
+            heroCards.addEventListener('mouseleave', () => {
+                isHovered = false;
+                startHeroRotation();
+            });
+        }
+
+        document.addEventListener('visibilitychange', () => {
+            if (document.hidden) {
+                stopHeroRotation();
+            } else {
+                startHeroRotation();
+            }
+        });
+
+        const handleHeroMotionChange = () => {
+            stopHeroRotation();
+            if (reducedMotionPreference.matches) {
+                showHeroHighlight(0, false);
+            } else {
+                startHeroRotation();
+            }
+        };
+        if (typeof reducedMotionPreference.addEventListener === 'function') {
+            reducedMotionPreference.addEventListener('change', handleHeroMotionChange);
+        }
+
+        updateHeroWinDots();
+        startHeroRotation();
+    }
+
     const aboutImg = document.querySelector('.about-portrait-img');
     if (aboutImg && aboutImg.complete && aboutImg.naturalWidth > 0) {
         aboutImg.classList.add('is-active');

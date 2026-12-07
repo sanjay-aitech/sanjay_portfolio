@@ -8,7 +8,7 @@
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Caveat:wght@600&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700;800&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Caveat:wght@600&family=Outfit:wght@400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700;800&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -206,12 +206,28 @@
                     </div>
                 </div>
 
-                <!-- Right Column (Inspiration Quote Card) -->
-                <div class="hero-col-right fade-up">
-                    <div class="hero-sparkle-card">
-                        <div class="sparkle-star">✦</div>
-                        <p class="sparkle-quote"><span class="quote-tamil" lang="ta">எண்ணம் போல் வாழ்க்கை.</span><span class="quote-translation" lang="en">— Life is as you think.</span></p>
-                    </div>
+                <!-- Right Column (Availability and Highlights) -->
+                <div class="hero-col-right">
+                    <article class="hero-status">
+                        <div class="hero-status-heading">
+                            <span class="hero-status-dot" aria-hidden="true"></span>
+                            <span>Open to opportunities</span>
+                        </div>
+                    </article>
+                    <article class="hero-win">
+                        <div class="hero-win-heading">
+                            <span>Highlights</span>
+                            <span aria-hidden="true">🏆</span>
+                        </div>
+                        <p class="hero-win-text" id="heroWinText" aria-live="polite" aria-atomic="true">SIH 2025: National Finalist</p>
+                        <div class="hero-win-dots" aria-label="Choose a highlight">
+                            <button class="hero-win-dot" type="button" aria-label="Show highlight: SIH 2025: National Finalist" aria-current="true"></button>
+                            <button class="hero-win-dot" type="button" aria-label="Show highlight: CMR Hackfest 3.0: 1st Runner-Up"></button>
+                            <button class="hero-win-dot" type="button" aria-label="Show highlight: AMD Slingshot 2026: Top 10 Team, Tamil Nadu"></button>
+                            <button class="hero-win-dot" type="button" aria-label="Show highlight: AI Impact Buildathon (GUVI &amp; HCL): National Finalist"></button>
+                            <button class="hero-win-dot" type="button" aria-label="Show highlight: VIT Bhopal Health Hackathon: Final Round"></button>
+                        </div>
+                    </article>
                 </div>
             </div>
         </section>
