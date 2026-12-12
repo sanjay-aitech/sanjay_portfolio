@@ -721,7 +721,7 @@ document.addEventListener('DOMContentLoaded', () => {
             },
             {
                 title: 'ZenAI Hackathon',
-                detail: 'Special Mention, ₹5,000 cash prize — Sri Shakthi Institute of Engineering and Technology',
+                detail: 'Special Mention, ₹5,000 prize — Sri Shakthi Institute',
                 image: 'assets/images/achievements/zenai.jpg',
                 alt: 'ZenAI Hackathon Special Mention at Sri Shakthi Institute of Engineering and Technology',
                 initials: 'ZenAI'
